@@ -58,5 +58,6 @@ describe("UpgradePanel", () => {
       />
     );
     expect(screen.getByRole("button", { name: /accept/i })).toBeDisabled();
+    expect(screen.getByRole("button", { name: /suggest a different/i })).toBeDisabled();
   });
 });
